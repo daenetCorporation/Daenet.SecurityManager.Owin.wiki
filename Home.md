@@ -9,7 +9,6 @@ public void GetData(dynamic app)
       . . . 
 } 
 
-
 By decorating the operation with attribute, you want to indicate, that only users who are in role of  ‘UsersWhoCanCallThisOperation’ may call this operation. This is very easy 
 and architecturally nice way (aspect oriented) to request authorization by the framework. But the problem is that Facebook and most other OAuth providers do not provide you any way to attach any kind of roles/claims to your token. One of providers which was able to do that is Azure Access Control Service. 
 
@@ -109,4 +108,5 @@ By using of such kind of authorization we provide you a system called SecurityMa
 This project is available as NuGet package 'DaenetSecurityManagerOwin' at : https://www.nuget.org/packages/DaenetSecurityManagerOwin/1.0.10https://www.nuget.org/packages/DaenetSecurityManagerOwin/1.0.10
  or
 Install-Package DaenetSecurityManagerOwin 
+
 

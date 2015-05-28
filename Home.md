@@ -107,6 +107,6 @@ As you see, the system has merged original claims with the list of custom claims
 By using of such kind of authorization we provide you a system called SecurityManager to organize applications, users, groups and roles. But by using of this OWIN middleware you can easily inject your own role provider. One of them is provided in a NuGet package (see bellow). Imagine how easy is to extend Facebook or twitter OAuth tokens of you external users with custom roles which are 100% under your control. This is a nice opportunity to integrate your own authorization with cloud based token providers. Let them do authentication and you take a care about authorization.
 
 This project is available as NuGet package 'DaenetSecurityManagerOwin' at : https://www.nuget.org/packages/DaenetSecurityManagerOwin/1.0.10https://www.nuget.org/packages/DaenetSecurityManagerOwin/1.0.10
-or
+ or
 Install-Package DaenetSecurityManagerOwin 
 

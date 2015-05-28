@@ -77,29 +77,31 @@ Following picture shows roles as delivered in AAD OAuth token. This is the list 
 
 All claims shown above originate from the OAuth token as issued by provider. After the authorization has executed you will notice additional roles in the identity:
 
-Results View	Expanding the Results View will enumerate the IEnumerable	
+Results View	Expanding the Results View will enumerate the IEnumerable
+
+  
     [0]	{aud: 405818f4-8711-4228-869e-5a17ee658d90}	System.Security.Claims.Claim
     [1]	{iss: https://sts.windows.net/bb5ae0d6-336c-4ff7-874b-e015b166cc87/}	System.Security.Claims.Claim
     [2]	{iat: 1432796481}	System.Security.Claims.Claim
     [3]	{nbf: 1432796481}	System.Security.Claims.Claim
     [4]	{exp: 1432800381}	System.Security.Claims.Claim
     [5]	{ver: 1.0}	System.Security.Claims.Claim
-[6]	{http://schemas.microsoft.com/identity/claims/tenantid: b***}	System.Security.Claims.Claim
-[7]	{http://schemas.microsoft.com/identity/claims/objectidentifier: 5***c}	System.Security.Claims.Claim
-[8]	{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn: user1@**.onmicrosoft.com}	System.Security.Claims.Claim
-[9]	{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier: ***B28}System.Security.Claims.Claim
-[10]	{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname: User1}	System.Security.Claims.Claim
-[11]	{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname: User1}	System.Security.Claims.Claim
-[12]	{name: user1}	System.Security.Claims.Claim
-[13]	{http://schemas.microsoft.com/claims/authnmethodsreferences: pwd}	System.Security.Claims.Claim
-[14]	{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name: user1@**.onmicrosoft.com}	System.Security.Claims.Claim
-[15]	{nonce: 8fc36072-4e66-46c4-8e17-9d58b02ed5fa}	System.Security.Claims.Claim
-[16]	{pwd_exp: 2341914}	System.Security.Claims.Claim
-[17]	{pwd_url: https://portal.microsoftonline.com/ChangePassword.aspx}	System.Security.Claims.Claim
-[18]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Schleifer}	System.Security.Claims.Claim**
-[19]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Dreher}	System.Security.Claims.Claim**
-[20]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Toolmanagement}	System.Security.Claims.Claim**
-[21]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Admin}	System.Security.Claims.Claim**
+    [6]	{http://schemas.microsoft.com/identity/claims/tenantid: b***}	System.Security.Claims.Claim
+    [7]	{http://schemas.microsoft.com/identity/claims/objectidentifier: 5***c}	System.Security.Claims.Claim
+    [8]	{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn: user1@**.onmicrosoft.com}	System.Security.Claims.Claim
+    [9]	{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier: ***B28}System.Security.Claims.Claim
+    [10]{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname: User1}	System.Security.Claims.Claim
+    [11]{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname: User1}	System.Security.Claims.Claim
+    [12]{name: user1}	System.Security.Claims.Claim
+    [13]{http://schemas.microsoft.com/claims/authnmethodsreferences: pwd}	System.Security.Claims.Claim
+    [14]{http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name: user1@**.onmicrosoft.com}	System.Security.Claims.Claim
+    [15]{nonce: 8fc36072-4e66-46c4-8e17-9d58b02ed5fa}	System.Security.Claims.Claim
+    [16]{pwd_exp: 2341914}	System.Security.Claims.Claim
+    [17]{pwd_url: https://portal.microsoftonline.com/ChangePassword.aspx}	System.Security.Claims.Claim
+    [18]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Schleifer}	System.Security.Claims.Claim**
+    [19]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Dreher}	System.Security.Claims.Claim**
+    [20]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Toolmanagement}	System.Security.Claims.Claim**
+    [21]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Admin}	System.Security.Claims.Claim**
 
 As you see, the system has merged original claims with the list of custom claims (of role type). Now you can decorate your operations with any of roles 18-21.
 

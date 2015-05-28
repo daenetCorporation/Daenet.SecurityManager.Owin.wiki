@@ -1,13 +1,13 @@
 This project implements the OWIN middleware for custom external authorization systems. The idea behind custom authorization is very simple. Imagine your application is using authentication providers like Facebook, Twitter, Azure Active Directory etc. All these providers will provide you an OAuth token with a set of claims, which 
-obviously have some meaning in context of a token provider. However, none of them provide claims which are relevant to your organization. Some of providers like Azure Active Directory can be tweaked for that purpose, but most of them cannot. For example, imagine you have an REST-API operation called GetData() and you want that only specific users can call that operation. Most of samples which you can find in internet are mostly focused to authentication. It means once user is authenticated it can access all operations (methods/actions). This is an implicit authorization. In more complex applications especially in distributed systems and microservices, this is not very practicable approach.
+obviously have some ScmAuthorizeAttributemeaning in context of a token provider. However, none of them provide claims which are relevant to your organization. Some of providers like Azure Active Directory can be tweaked for that purpose, but most of them cannot. For example, imagine you have an REST-API operation called GetData() and you want that only specific users can call that operation. Most of samples which you can find in internet are mostly focused to authentication. It means once user is authenticated it can access all operations (methods/actions). This is an implicit authorization. In more complex applications especially in distributed systems and microservices, this is not very practicable approach.
 
 To make this working you would typically do something like this:
 
-[Authorize(‘UsersWhoCanCallThisOperation’)  
-public void GetData(dynamic app) 
-{
-      . . . 
-} 
+    [Authorize(‘UsersWhoCanCallThisOperation’)  
+    public void GetData(dynamic app) 
+    {
+          . . . 
+    } 
 
 By decorating the operation with attribute, you want to indicate, that only users who are in role of  ‘UsersWhoCanCallThisOperation’ may call this operation. This is very easy 
 and architecturally nice way (aspect oriented) to request authorization by the framework. But the problem is that Facebook and most other OAuth providers do not provide you any way to attach any kind of roles/claims to your token. One of providers which was able to do that is Azure Access Control Service. 
@@ -38,11 +38,11 @@ Following picture shows (obfuscated) how claims look like. By default, you can d
 Assume you want to inject in the list of claims your claim with name ‘UsersWhoCanCallThisOperation’’' and decorate your operation GetData as already shown above. All you have to do 
 is to decorate your operation with ScmAuthorizeAttribute. This will do the magic.
 
-[ScmAuthorizeAttribute(‘UsersWhoCanCallThisOperation’)] 
-public ExpandoObject GetTool(string num, int? ver) 
-{ 
-   … 
-} 
+    [ScmAuthorizeAttribute(‘UsersWhoCanCallThisOperation’)] 
+    public ExpandoObject GetTool(string num, int? ver) 
+    { 
+       … 
+    } 
 
 This ScmAuthorizeAttribute-"attribute" is implemented in this GIT project.
 

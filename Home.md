@@ -97,10 +97,10 @@ Results View	Expanding the Results View will enumerate the IEnumerable
 [15]	{nonce: 8fc36072-4e66-46c4-8e17-9d58b02ed5fa}	System.Security.Claims.Claim
 [16]	{pwd_exp: 2341914}	System.Security.Claims.Claim
 [17]	{pwd_url: https://portal.microsoftonline.com/ChangePassword.aspx}	System.Security.Claims.Claim
-**[18]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Schleifer}	System.Security.Claims.Claim**
-**[19]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Dreher}	System.Security.Claims.Claim**
-**[20]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Toolmanagement}	System.Security.Claims.Claim**
-**[21]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Admin}	System.Security.Claims.Claim**
+[18]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Schleifer}	System.Security.Claims.Claim**
+[19]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Dreher}	System.Security.Claims.Claim**
+[20]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Toolmanagement}	System.Security.Claims.Claim**
+[21]	{http://schemas.microsoft.com/ws/2008/06/identity/claims/role: MyApp.Admin}	System.Security.Claims.Claim**
 
 As you see, the system has merged original claims with the list of custom claims (of role type). Now you can decorate your operations with any of roles 18-21.
 
